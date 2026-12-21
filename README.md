@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9ecb,100:12060d&height=220&section=header&text=FRAXYK&fontSize=72&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=FiveM%20%E2%80%A2%20Web%20%E2%80%A2%20Self-hosting&descSize=18&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9ecb,100:12060d&height=220&section=header&text=FRAXYK&fontSize=72&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=FiveM%20%E2%80%A2%20Web%20%E2%80%A2%20Webmail&descSize=18&descAlignY=62" width="100%" />
 
 <a href="https://discord.com/users/795216412158853140"><img src="https://img.shields.io/badge/DISCORD-fraxyk-ff9ecb?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a0b14" /></a>
 <a href="https://github.com/fraxyk"><img src="https://img.shields.io/badge/GITHUB-fraxyk-ff9ecb?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0b14" /></a>
