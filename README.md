@@ -4,7 +4,7 @@
 
 <a href="https://discord.com/users/795216412158853140"><img src="https://img.shields.io/badge/DISCORD-fraxyk-ff9ecb?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a0b14" /></a>
 <a href="https://github.com/fraxyk"><img src="https://img.shields.io/badge/GITHUB-fraxyk-ff9ecb?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0b14" /></a>
-<a href="https://cutekitty.fun"><img src="https://img.shields.io/badge/WEB-wiseroleplay.pro-ff9ecb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a0b14" /></a>
+<a href="https://cutekitty.fun"><img src="https://img.shields.io/badge/WEB-cutekitty.fun-ff9ecb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a0b14" /></a>
 
 <br/><br/>
 
