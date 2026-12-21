@@ -49,7 +49,7 @@ I enjoy refining things down to the last detail to ensure everything is exactly 
 
 ## PROJECTS
 
-| Projekt | Popis |
+| Project | Description |
 |---|---|
 | [m4-hud](https://github.com/fraxyk/m4-hud) | FIVEM ESX HUD FOR PVP |
 
