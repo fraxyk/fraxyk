@@ -16,11 +16,10 @@
 
 <div align="center">
 
-## 🌸 ABOUT ME
+## ABOUT ME
 
-Developer z Česka, který staví FiveM skripty, weby a vlastní servery.<br/>
-Baví mě dotahovat věci do detailu – od UI až po backend.<br/>
-Hobby, učení a vlastní projekty každý den.
+A Czech developer working on FiveM scripts, websites, Discord bots, and custom email services.<br/>
+I enjoy refining things down to the last detail to ensure everything is exactly as it should be.<br/>
 
 </div>
 
@@ -28,7 +27,7 @@ Hobby, učení a vlastní projekty každý den.
 
 <div align="center">
 
-## ⚡ TECH STACK
+## TECH STACK
 
 <img src="https://skillicons.dev/icons?i=lua,html,css,js,nodejs,discord,linux,git&theme=dark" />
 
@@ -38,9 +37,9 @@ Hobby, učení a vlastní projekty každý den.
 
 <div align="center">
 
-## 🚀 CURRENTLY FOCUSED ON
+## CURRENTLY FOCUSED ON
 
-`FiveM Scripts` • `Web Development` • `Discord Bots` • `Self-hosted Mail`
+`FiveM Scripts` • `Web Development` • `Discord Bots` • `Webmail`
 
 </div>
 
@@ -48,16 +47,15 @@ Hobby, učení a vlastní projekty každý den.
 
 <div align="center">
 
-## 📂 PROJECTS
+## PROJECTS
 
 | Projekt | Popis |
 |---|---|
-| [m4-hud](https://github.com/fraxyk/m4-hud) | ESX HUD pro PvP |
-| [wiseweb](https://github.com/fraxyk/wiseweb) | Web pro Wise Roleplay |
+| [m4-hud](https://github.com/fraxyk/m4-hud) | FIVEM ESX HUD FOR PVP |
 
 <br/>
 
-*„Build it simple, make it beautiful."* 🌸
+*„Build it simple, make it beautiful."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12060d,100:ff9ecb&height=120&section=footer" width="100%" />
 
